@@ -15,10 +15,10 @@ RUN addgroup steam \
     && useradd -g steam steam \
     && usermod -aG sudo steam
 
-ENV TICKRATE=""
-ENV MAXPLAYERS=""
-ENV API_KEY=""
-ENV STEAM_ACCOUNT=""
+#ENV TICKRATE=""
+#ENV MAXPLAYERS=""
+#ENV API_KEY=""
+#ENV STEAM_ACCOUNT=""
 
 RUN echo "steam ALL=(ALL) NOPASSWD: ALL" > /etc/sudoers.d/steam \
     && chmod 0440 /etc/sudoers.d/steam
